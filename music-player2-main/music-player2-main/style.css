@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Caveat+Brush&display=swap');
+
+
+.body{
+    font-family:  "Atma", serif, system-ui;
+    background: linear-gradient(to right, #0066ff 0%, #000066 100%);
+    background-image: url("R.jpg");
+    background-position-y: 948px;
+    margin: 0;
+    padding: 0;  
+    height: 100vh;  
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+
+.player-section {
+    display: flex;
+    flex-direction: column;   
+
+}
+.container {
+    background-color: #9394FF;
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    border-radius: 8px;
+    border: 2px solid rgb(0, 0, 0);
+    background: image-set(R);
+}
+.vinil {
+    width: 200px;
+    height: 200px;
+    border-radius: 90%;
+    border: 12px solid rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.controls{
+    display: flex;
+    gap: 15px;
+}
+
+#butao {
+    background-color: rgb(161, 77, 77);
+    color: black;
+    border: white;
+    border-radius: 1px solid black;
+}
+.album-art {
+    width: 200px;
+    height: 200px;
+    background-color:lightgrey;
+    border-radius: 100%;
+    display: flex;
+}
